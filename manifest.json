@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Persian RTL",
+  "version": "1.0.0",
+  "description": "On claude.ai, applies direction:rtl to .standard-markdown blocks that are majority Persian text.",
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*", "https://*.claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
